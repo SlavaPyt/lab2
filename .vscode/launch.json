@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Поиск в Википедии",
+      "request": "launch",
+      "mainClass": "ru.edu.wikisearch.Main"
+    }
+  ]
+}
